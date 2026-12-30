@@ -8,6 +8,8 @@ Mon carnet de musculation, à installer sur le téléphone.
 2. Touche Partager, puis « Sur l'écran d'accueil ».
 3. Ouvre l'appli avec son icône.
 
+Si la page affiche « 404 », la mise en ligne n'est pas encore terminée : attends quelques minutes, puis recharge.
+
 Les charges, les reps et les notes restent sur le téléphone : rien n'est envoyé ici.
 Pour les garder à l'abri, utilise « Sauvegarder mon carnet » dans l'onglet Rappels.
 
